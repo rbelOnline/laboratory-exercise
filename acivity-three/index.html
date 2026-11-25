@@ -1,0 +1,124 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Campus Activities</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Campus Activities</h1>
+            <p>Updates and activities for students</p>
+        </header>
+
+        <nav>
+            <a href="#announcement">Announcement</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <main>
+            <section id="announcement">
+                <h2>Announcement</h2>
+                <p>
+                    Welcome to the new semester! Stay tuned for upcoming events
+                    and activities.
+                </p>
+
+                <article class="announcement">
+                    <h3>IT Week 2026</h3>
+                    <p class="date">November 30, 2026</p>
+                    <p>
+                        Join the department activities, student exhibits, and
+                        friendly programming competitions during IT Week.
+                    </p>
+                </article>
+            </section>
+
+            <section id="schedule">
+                <h2>Schedule</h2>
+                <p>
+                    Welcome to the new semester! Stay tuned for upcoming events
+                    and activities.
+                </p>
+                <table>
+                    <caption>
+                        Selected IT Week Activities
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Activity</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Venue</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Opening Program</td>
+                            <td>9:00 AM</td>
+                            <td>Audio-Visual Room</td>
+                        </tr>
+                        <tr>
+                            <td>Web Design Exhibit</td>
+                            <td>10:30 AM</td>
+                            <td>Computer Laboratory 1</td>
+                        </tr>
+                        <tr>
+                            <td>Quiz Challenge</td>
+                            <td>1:30 PM</td>
+                            <td>Room 204</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <aside>
+                <h2>Reminder</h2>
+                <p>Bring your school ID when entering the activity venues.</p>
+            </aside>
+
+            <section id="contact">
+                <h2>Send an Inquiry</h2>
+                <form>
+                    <label for="student-name">Name</label>
+                    <input
+                        type="text"
+                        id="student-name"
+                        name="student-name"
+                        placeholder="Enter your name"
+                        required
+                    />
+
+                    <label for="student-email">Email</label>
+                    <input
+                        type="email"
+                        id="student-email"
+                        name="student-email"
+                        placeholder="name@example.com"
+                        required
+                    />
+
+                    <label for="activity">Activity of Interest</label>
+                    <select id="activity" name="activity">
+                        <option value="">Select an activity</option>
+                        <option value="exhibit">Web Design Exhibit</option>
+                        <option value="quiz">Quiz Challenge</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        placeholder="Type your inquiry"
+                    ></textarea>
+
+                    <button type="submit">Send Inquiry</button>
+                </form>
+            </section>
+
+            <footer>
+                <p>© 2026 Campus Activities. All Rights Reserved.</p>
+            </footer>
+        </main>
+    </body>
+</html>
