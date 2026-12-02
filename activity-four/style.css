@@ -16,7 +16,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #280538;
+    background-color: #29245c;
     padding: 10px 20px;
     color: #fff;
 }
@@ -33,7 +33,7 @@ body {
 }
 
 .nav-links a:hover {
-    color: #ffd700;
+    color: #a9659d;
 }
 
 .main-container {
@@ -49,6 +49,64 @@ body {
     padding: 20px;
     border-radius: 8px;
     text-align: center;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px;
+    background-color: #f1efff;
+    border-radius: 15px;
+    margin: 30px auto;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label {
+    color: #6254a5;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #29245c;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #51458f;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.hero-btn:hover {
+    background-color: #382f70;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
 }
 
 .section-title {
